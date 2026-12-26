@@ -220,17 +220,18 @@ const About = () => {
     { n: 1,  jsx: <><span className="kw">const</span> <span className="var">engineer</span> <span className="br">= {'{'}</span></> },
     { n: 2,  jsx: <>&nbsp;&nbsp;<span className="prop">name</span><span className="br">:</span> <span className="str">"Buddhadeb Bhattacharya"</span><span className="br">,</span></> },
     { n: 3,  jsx: <>&nbsp;&nbsp;<span className="prop">location</span><span className="br">:</span> <span className="str">"Toronto, Canada"</span><span className="br">,</span></> },
-    { n: 4,  jsx: <>&nbsp;&nbsp;<span className="prop">role</span><span className="br">:</span> <span className="str">"AI Researcher @ Rolplay.ai"</span><span className="br">,</span></> },
-    { n: 5,  jsx: <>&nbsp;&nbsp;<span className="prop">focus</span><span className="br">: [</span></> },
-    { n: 6,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Multi-Agent AI Systems"</span><span className="br">,</span></> },
-    { n: 7,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"LLM & RAG Pipelines"</span><span className="br">,</span></> },
-    { n: 8,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Computer Vision (YOLOv8)"</span><span className="br">,</span></> },
-    { n: 9,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Workflow Automation"</span><span className="br">,</span></> },
-    { n: 10, jsx: <>&nbsp;&nbsp;<span className="br">],</span></> },
-    { n: 11, jsx: <>&nbsp;&nbsp;<span className="prop">stack</span><span className="br">:</span> <span className="br">[</span><span className="str">"Python"</span><span className="br">,</span> <span className="str">"LangGraph"</span><span className="br">,</span></> },
-    { n: 12, jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Gemini"</span><span className="br">,</span> <span className="str">"FastAPI"</span><span className="br">,</span> <span className="str">"Docker"</span><span className="br">],</span></> },
-    { n: 13, jsx: <>&nbsp;&nbsp;<span className="prop">available</span><span className="br">:</span> <span className="kw">true</span><span className="br">,</span></> },
-    { n: 14, jsx: <><span className="br">{'}'}</span><span className="cmt">;</span></> },
+    { n: 4,  jsx: <>&nbsp;&nbsp;<span className="prop">experience</span><span className="br">:</span> <span className="str">"8+ years"</span><span className="br">,</span></> },
+    { n: 5,  jsx: <>&nbsp;&nbsp;<span className="prop">role</span><span className="br">:</span> <span className="str">"Senior AI Engineer @ Rolplay.ai"</span><span className="br">,</span></> },
+    { n: 6,  jsx: <>&nbsp;&nbsp;<span className="prop">focus</span><span className="br">: [</span></> },
+    { n: 7,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Multi-Agent AI Systems"</span><span className="br">,</span></> },
+    { n: 8,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"LLM & RAG Pipelines"</span><span className="br">,</span></> },
+    { n: 9,  jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Computer Vision (YOLOv8)"</span><span className="br">,</span></> },
+    { n: 10, jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Workflow Automation"</span><span className="br">,</span></> },
+    { n: 11, jsx: <>&nbsp;&nbsp;<span className="br">],</span></> },
+    { n: 12, jsx: <>&nbsp;&nbsp;<span className="prop">stack</span><span className="br">:</span> <span className="br">[</span><span className="str">"Python"</span><span className="br">,</span> <span className="str">"LangGraph"</span><span className="br">,</span></> },
+    { n: 13, jsx: <>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="str">"Gemini"</span><span className="br">,</span> <span className="str">"FastAPI"</span><span className="br">,</span> <span className="str">"Docker"</span><span className="br">],</span></> },
+    { n: 14, jsx: <>&nbsp;&nbsp;<span className="prop">available</span><span className="br">:</span> <span className="kw">true</span><span className="br">,</span></> },
+    { n: 15, jsx: <><span className="br">{'}'}</span><span className="cmt">;</span></> },
   ];
 
   return (
@@ -284,24 +285,26 @@ const About = () => {
           >
             <StatusBadge>
               <span className="dot" />
-              Open to new opportunities
+              Open to senior / staff AI engineering roles
             </StatusBadge>
 
             <Para variants={itemVariants}>
-              I'm an AI Engineer based in Toronto, currently building intelligent systems at Rolplay.ai.
-              My work spans multi-agent architectures, LLM-powered automation, and computer vision —
-              from a final-year 11-agent LangGraph surveillance platform (AwareX) to a production
-              WhatsApp AI coaching assistant used by real sales teams.
+              With 8+ years building production AI systems, I've progressed from early computer
+              vision pipelines and NLP models to architecting full multi-agent LLM platforms.
+              Currently at Rolplay.ai as a Senior AI Engineer — shipping an 11-agent LangGraph
+              surveillance platform (AwareX) and a production WhatsApp AI coach used by real
+              sales teams globally.
             </Para>
 
             <Para variants={itemVariants}>
-              Previously at 99IDEAS INFOTECH, I fine-tuned Gemma on custom datasets and built production
-              document processing pipelines using LayoutLM and Donut. I combine Python, Gemini,
-              FastAPI, and Docker to ship real AI — not just notebooks.
+              Across 5+ companies I've led ML platform design, mentored junior engineers,
+              driven MLOps adoption, and owned end-to-end delivery of AI products from concept
+              to 50K+ daily-user scale. I combine Python, Gemini, LangGraph, FastAPI, and Docker
+              to ship real AI — not just notebooks.
             </Para>
 
             <Para variants={itemVariants}>
-              Technologies I work with:
+              Core stack:
             </Para>
 
             <SkillsList>

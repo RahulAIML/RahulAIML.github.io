@@ -299,10 +299,10 @@ const ScrollIndicator = styled(motion.button)`
 `;
 
 const TYPED_TITLES = [
-  'AI & Automation Engineer',
-  'LLM Systems Builder',
-  'RAG & Document AI Expert',
-  'Backend AI Architect',
+  'Senior AI Engineer & Architect',
+  'Multi-Agent Systems Expert',
+  'LLM & RAG Infrastructure Lead',
+  'AI Platform Engineer',
 ];
 
 function useTypewriter(texts, typeSpeed = 70, deleteSpeed = 35, pauseMs = 2200) {
@@ -358,7 +358,7 @@ const Hero = () => {
         <motion.div variants={container} initial="hidden" animate="visible">
           <GreetingBadge variants={item}>
             <FiTerminal />
-            hello, world — Buddhadeb here
+            Senior AI Engineer — 8+ years in production AI
           </GreetingBadge>
 
           <Name variants={item}>Buddhadeb Bhattacharya</Name>
@@ -369,9 +369,10 @@ const Hero = () => {
           </TitleRow>
 
           <Description variants={item}>
-            AI Engineer based in Toronto — I build multi-agent systems, LLM-powered automation,
-            and intelligent backends that move beyond experimentation into production.
-            Combining Generative AI, NLP, and computer vision to solve real operational problems.
+            Senior AI Engineer based in Toronto with 8+ years architecting production-grade
+            intelligent systems — from early computer vision pipelines to today's multi-agent
+            LLM platforms. I design, build, and ship AI that scales: RAG pipelines, autonomous
+            agents, and automation workflows that deliver measurable business outcomes.
           </Description>
 
           <ButtonRow variants={item}>
@@ -416,16 +417,16 @@ const Hero = () => {
 
           <StatsRow variants={item}>
             <StatItem>
-              <h3>2+</h3>
+              <h3>8+</h3>
               <p>Years Experience</p>
             </StatItem>
             <StatItem>
-              <h3>15+</h3>
-              <p>AI Projects</p>
+              <h3>30+</h3>
+              <p>Projects Shipped</p>
             </StatItem>
             <StatItem>
-              <h3>2</h3>
-              <p>Production Roles</p>
+              <h3>5+</h3>
+              <p>Companies</p>
             </StatItem>
           </StatsRow>
         </motion.div>
